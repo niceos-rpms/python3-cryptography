@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "cryptography-43.0.3.tar.gz",
+      "gost12": "4e79cf6bd8f0dbce82dc2d388196f121e433637afe113d65686506eab4324871",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "cryptography-43.0.3.tar.gz",
+      "remote_url": "https://pypi.io/packages/source/c/cryptography/cryptography-43.0.3.tar.gz",
+      "sha256": "315b9001266a492a6ff443b61238f956b214dbec9910a081ba5b6646a055a805",
+      "size": 686989,
+      "token": "https://pypi.io/packages/source/c/cryptography/cryptography-43.0.3.tar.gz",
+      "wanted": "cryptography-43.0.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-cryptography",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "43.0.3-1",
+    "name": "python3-cryptography",
+    "release": "1",
+    "version": "43.0.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-cryptography.spec",
+    "gost12": "c6f97f9d84e62499b23a35cbfe98d64caf113ae07ca52bbc28518cea91103dd6",
+    "preprocessed_sha256": "30c6ad3491772974ac0ef115f602ff14a48079a35064173083e63c1109e0e883",
+    "sha256": "4f6636c551c1e10cd05bd120c27b66fe97590ad4946431ed40fefece80066390"
+  }
+}
